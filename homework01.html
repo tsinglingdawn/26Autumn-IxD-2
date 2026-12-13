@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Math Puzzle</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 60px; }
+  </style>
+</head>
+<body>
+  <h2> 1 + 1 = ? </h2>
+
+  <h3>答案是多少？</h3>
+  <form id="myForm">
+    <input type="number" id="answerInput" placeholder="输入答案">
+    <button type="submit">提交</button>
+  </form>
+  <h3 id="resultBox">结果是……</h3>
+  <script>
+      let answer = 2;
+
+
+      let box = document.getElementById("resultBox");
+          document.getElementById("myForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+    </script>
+  <script>
+      if (guess === answer) {
+        box.textContent = "答对了！";
+        box.style.color = "green";
+      } else {"不对哦，答案是2 ";
+          box.style.color = "red";
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
